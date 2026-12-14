@@ -76,9 +76,11 @@ public class Solution {
         if(Xwins && Owins)
             return false;
         
+        // If X wins there must be exactly 1 move difference cause X starts first
         if(Xwins && moveDifference != 1)
             return false;
         
+        // If O wins there must be exactly 0 move difference
         if(Owins && moveDifference != 0)
             return false;
 
@@ -86,6 +88,7 @@ public class Solution {
         if(moveDifference != 0 && moveDifference != 1)
             return false;
         
+        // If neither wins O can't have more moves than X
         if(Ocount > Xcount)
             return false;
 
