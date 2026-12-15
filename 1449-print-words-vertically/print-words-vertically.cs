@@ -2,18 +2,16 @@ public class Solution {
     public IList<string> PrintVertically(string s) {
         string[] words = s.Split(" ");
         int n = words.Length;
-        
-        string longestWord = words[0];
         int longestWordCount = words[0].Length;
 
         // Gets the longest word
         for(int i = 1; i < n; i++){
             if(words[i].Length > longestWordCount){
-                longestWord = words[i];
                 longestWordCount = words[i].Length;
             }
         }
 
+        // Create and populate word matrix
         char[,] wordMatrix = new char[n, longestWordCount];
         int m = 0;
 
@@ -28,6 +26,8 @@ public class Solution {
 
         IList<string>ans = new List<string>(n);
 
+        // Add the words to the list
+        // Populates the word strings going down vertically
         for(int i = 0; i < longestWordCount; i++){
             string word = "";
 
