@@ -28,14 +28,6 @@ public class Solution {
 
         IList<string>ans = new List<string>(n);
 
-        // For printing matrix only
-        for(int i = 0; i < longestWordCount; i++){
-            for(int j = 0; j < n; j++){
-                Console.Write(wordMatrix[j, i]);
-            }
-            Console.WriteLine();
-        }
-
         for(int i = 0; i < longestWordCount; i++){
             string word = "";
 
